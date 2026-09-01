@@ -54,6 +54,8 @@ if TYPE_CHECKING:
     from _pytest.fixtures import FixtureManager
 
 
+import utils.transport
+import utils.session
 def pytest_addoption(parser: Parser) -> None:
     group = parser.getgroup("general")
     group._addoption(  # private to use reserved lower-case short option
